@@ -1,19 +1,9 @@
-/* 1 & 2 : Même police sans-serif (y compris input et button) + suppression des marges internes et externes */
-*,
-button {
-  margin: 0;
-  padding: 0;
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+[title]{
+  color: blue;
 }
-
-/* 3 & 5 : Couleur gris foncé sur toute la page + espace libre autour du contenu */
-body {
-  color: #333333;
-  padding: 32px;
+[type="texte"]{
+  border: 3px solid black;
 }
-
-/* 4 : Titre principal bleu et plus grand que le reste */
-h1 {
-  color: #0056b3;
-  font-size: 2.25rem;
+[class~="important"] {
+    font-weight: bold;
 }
